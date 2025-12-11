@@ -4,7 +4,7 @@ using System.Linq;
 using AoC.Challenges;
 
 internal class Program {
-    private static List<Challenge> challenges = [new Challenge1()];
+    private static List<Challenge> challenges = [new Challenge1(), new Challenge2()];
     
     public static void Main(string[] args) {
         Console.WriteLine($"Which challenge do you want to run? [1-{challenges.Count}]");

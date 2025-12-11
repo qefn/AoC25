@@ -43,6 +43,4 @@ public class Challenge1 : Challenge {
         Console.WriteLine($"Part1: The dial ended up at 0 {part1} times after a rotation.");
         Console.WriteLine($"Part2: The dial moved over 0 {part2} times during all rotations.");
     }
-    
-    
 }
